@@ -12,11 +12,11 @@
 	"license": "ISC",
 	"type": "commonjs",
 	"devDependencies": {
-		"@tailwindcss/postcss": "^4.3.3",
 		"parcel": "^2.16.4"
 	},
 	"dependencies": {
-		"@tailwindcss/vite": "^4.3.3",
+		"@tailwindcss/postcss": "^4.3.3",
+		"postcss": "^8.5.26",
 		"tailwindcss": "^4.3.3"
 	}
 }
